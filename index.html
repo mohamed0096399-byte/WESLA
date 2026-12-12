@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14233f">
+  <title>WESLA | وصلة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">و</span><span>WESLA</span></a>
+    <label class="search"><span>⌕</span><input id="search" placeholder="ابحث عن منشورات..." aria-label="ابحث عن منشورات"></label>
+    <button class="avatar" title="الملف الشخصي">م</button>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="profile-mini"><div class="avatar big">م</div><div><b>مرحباً بك في وصلة</b><small>مساحتك للتواصل والمشاركة</small></div></div>
+      <nav>
+        <a class="active" href="#">⌂ <span>الرئيسية</span></a>
+        <a href="#discover">✦ <span>اكتشف</span></a>
+        <a href="#friends">♧ <span>الأصدقاء</span></a>
+        <a href="#saved">♡ <span>المحفوظات</span></a>
+      </nav>
+      <div class="side-note"><b>وصلة تجمعنا</b><p>شارك أفكارك وتواصل باحترام مع مجتمعك.</p></div>
+    </aside>
+
+    <section class="feed">
+      <section class="welcome">
+        <div><p class="eyebrow">مجتمعك يبدأ من هنا</p><h1>عالمك أقرب مع وصلة</h1><p>تواصل، شارك، واكتشف أشخاصاً وأفكاراً جديدة.</p></div>
+        <div class="welcome-art" aria-hidden="true"><span>و</span><i></i><i></i></div>
+      </section>
+
+      <section class="composer card">
+        <div class="composer-head"><div class="avatar">م</div><span>ماذا يدور في بالك اليوم؟</span></div>
+        <textarea id="postText" rows="3" placeholder="اكتب شيئاً جميلاً وشاركه مع الآخرين..."></textarea>
+        <div class="composer-actions"><small>كن إيجابياً، واحترم الآخرين.</small><button id="publish" class="primary">نشر المنشور</button></div>
+      </section>
+
+      <div class="section-title"><h2>آخر المنشورات</h2><span>موجز المجتمع</span></div>
+      <div id="posts" class="posts">
+        <article class="post card">
+          <div class="post-head"><div class="avatar">و</div><div class="person"><b>فريق وصلة</b><small>منذ قليل · إعلان ترحيبي</small></div><button class="more" aria-label="المزيد">•••</button></div>
+          <p>أهلاً بك في <b>WESLA</b>! هنا تبدأ مساحة جديدة للتواصل ومشاركة اللحظات والأفكار مع الجميع. 💙</p>
+          <div class="post-actions"><button class="like">♡ <span>إعجاب</span></button><button class="comment">◯ <span>تعليق</span></button><button class="share">↗ <span>مشاركة</span></button></div>
+        </article>
+      </div>
+      <p class="footnote">هذه نسخة تجريبية أولية. المنشورات هنا محفوظة على هذا الجهاز فقط.</p>
+    </section>
+
+    <aside class="right-panel">
+      <div class="card panel-card"><h3>عن وصلة</h3><p>منصة اجتماعية عربية تجمع الناس في مساحة واحدة للمشاركة والتواصل.</p><span class="tag">نسخة تجريبية</span></div>
+      <div class="card panel-card"><h3>إرشادات المجتمع</h3><ul><li>احترم الآخرين.</li><li>لا تنشر معلوماتك الخاصة.</li><li>أبلغ عن المحتوى المسيء.</li></ul></div>
+    </aside>
+  </main>
+  <footer>© 2026 WESLA — وصلة. جميع الحقوق محفوظة.</footer>
+  <script src="app.js"></script>
+</body>
+</html>
